@@ -1,0 +1,11 @@
+samples/monthly_errors.csv:0 line-endings info: line endings: LF
+samples/monthly_errors.csv:0 database info: database: 200112
+samples/monthly_errors.csv:0 tables info: monthly table: 13 rows, 200101 to 200112 (header line 5)
+samples/monthly_errors.csv:0 tables info: annual table: 1 row, 2001 to 2001 (header line 21)
+samples/monthly_errors.csv:0 annual-max info: annual identities over 1 year, largest RF difference 0.070 (2001), largest Mkt-RF difference 0.003 (2001)
+samples/monthly_errors.csv:8 too-low error: SMB value -100.50 is -100 or less
+samples/monthly_errors.csv:8 format warning: HML value 0.1 does not have exactly two decimals
+samples/monthly_errors.csv:11 duplicate-key error: key 200105 appears again (first on line 10)
+samples/monthly_errors.csv:22 annual-rf warning: annual RF for 2001 is 3.73; the twelve monthly RF values compound to 3.659998; difference 0.070 is over 0.06
+samples/monthly_errors.csv: errors 2, warnings 2, info 5
+not checked: whether the data are right, SMB, HML, RMW, CMA and Mom annual definitions, other library files

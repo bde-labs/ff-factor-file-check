@@ -1,0 +1,23 @@
+This file was created using the 200112 CRSP database.
+The numbers in this file are made up for tests.
+The annual RF is compounded from the monthly RF.
+
+,Mkt-RF,SMB,HML,RF
+200101,   1.00,   0.20,  -0.50,   0.30
+200102,  -2.00,  -0.10,   0.40,   0.30
+200103,   3.00,   0.30,   0.10,   0.30
+200104,   0.50,   0.00,   0.20,   0.30
+200105,  -1.50,   0.10,  -0.30,   0.30
+200106,   2.50,  -0.20,   0.00,   0.30
+200107,   0.00,   0.40,   0.30,   0.30
+200108,  -3.00,   0.10,  -0.20,   0.30
+200109,   4.00,  -0.30,   0.10,   0.30
+200110,   1.00,   0.20,   0.40,   0.30
+200111,  -0.50,   0.00,  -0.10,   0.30
+200112,   2.00,   0.10,   0.20,   0.30
+
+ Annual Factors: January-December 
+,Mkt-RF,SMB,HML,RF
+  2001,   7.20,   0.80,   0.60,   3.66
+
+Copyright 2001 Example
