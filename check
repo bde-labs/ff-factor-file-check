@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Runs the tests and the CLI on the committed made-up samples. Offline, standard library only, writes no files.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+
+# expect CODE EXPECTED_FILE ARGS...: the CLI exits with CODE and its output equals EXPECTED_FILE byte for byte.
+# Each case below writes to only one of stdout and stderr, so merging them keeps a fixed order.
+expect() {
+    local code="$1" expected="$2"
+    shift 2
+    set +e
+    python3 -B -m ff_factor_file_check "$@" 2>&1 | diff "$expected" -
+    local status=("${PIPESTATUS[@]}")
+    set -e
+    test "${status[0]}" -eq "$code"
+    test "${status[1]}" -eq 0
+}
+
+python3 -B -m unittest discover -s tests
+expect 0 samples/monthly_clean.expected samples/monthly_clean.csv
+expect 0 samples/daily_pair.expected --daily samples/daily_short.csv samples/monthly_short.csv
+expect 1 samples/monthly_errors.expected samples/monthly_errors.csv
+expect 2 samples/empty.expected samples/empty.csv
+expect 2 samples/missing.expected samples/missing.csv
+echo "ff-factor-file-check: all checks passed"
