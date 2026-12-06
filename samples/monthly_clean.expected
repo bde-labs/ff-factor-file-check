@@ -1,0 +1,7 @@
+samples/monthly_clean.csv:0 line-endings info: line endings: LF
+samples/monthly_clean.csv:0 database info: database: 200112
+samples/monthly_clean.csv:0 tables info: monthly table: 12 rows, 200101 to 200112 (header line 5)
+samples/monthly_clean.csv:0 tables info: annual table: 1 row, 2001 to 2001 (header line 20)
+samples/monthly_clean.csv:0 annual-max info: annual identities over 1 year, largest RF difference 0.000 (2001), largest Mkt-RF difference 0.003 (2001)
+samples/monthly_clean.csv: errors 0, warnings 0, info 5
+not checked: whether the data are right, SMB, HML, RMW, CMA and Mom annual definitions, other library files
